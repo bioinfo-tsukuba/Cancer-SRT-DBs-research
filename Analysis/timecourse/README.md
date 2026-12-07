@@ -107,7 +107,33 @@ python3 make_timecourse.py
 
 ```
 
-#### 3-4. Dependency
+### Font size, figure dimension, and network visualization adjustments (make_timecourse_font.py, convert_cmyk.py)
+
+#### make_timecourse_font.py
+Set the figure dimensions to 170 × 120 mm for double-column placement.
+Standardized the font sizes of the plot title, database labels, axis labels, year labels, legends, colorbar labels, and tick labels to 10 pt.
+Prioritized Arial in the font selection settings.
+Increased the PNG output resolution from 260 dpi to 600 dpi.
+Removed bbox_inches="tight" and pad_inches=0.25 from the figure export settings to preserve the specified figure dimensions.
+Reduced node sizes, node border widths, arrow sizes, and edge widths to improve readability at the reduced figure size.
+Reduced the widths of shared-error bands while retaining the original scaling function.
+Reduced the X-axis arrow size and line width.
+Retained editable text in SVG outputs.
+No changes were made to data processing, network construction, node positioning algorithms, edge drawing logic, or color schemes.
+Usage is the same as for `make_timecourse.py`.
+
+#### convert_cmyk.py
+convert_cmyk.py converts RGB images to CMYK TIFF files using an ICC color profile, while preserving the original pixel dimensions.
+Input: The input filename is hard-coded in the script. Modify INPUT_FILE before execution.
+Output: CMYK TIFF files with LZW compression (600 dpi metadata by default).
+Note: The script uses the macOS Generic CMYK ICC profile. Modify CMYK_PROFILE if necessary.
+Run the script using:
+
+```bash
+python3 convert_cmyk.py
+```
+
+## Dependency
 The required Python packages are listed in the following file: 
 `../requirements.txt`
 
