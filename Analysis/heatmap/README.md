@@ -104,7 +104,7 @@ python3 make_heatmap.py
 
 These output files are automatically generated in the same directory as the script.
 
-### Font size and heatmap layout adjustments (make_heatmap_font.py, convert_smyk.py)
+### Font size and heatmap layout adjustments (make_heatmap_font.py, convert_cmyk.py)
 
 #### make_heatmap_font.py
 Set the figure width to 170 mm for double-column placement.
