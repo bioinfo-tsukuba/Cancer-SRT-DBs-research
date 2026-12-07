@@ -104,7 +104,31 @@ python3 make_heatmap.py
 
 These output files are automatically generated in the same directory as the script.
 
-#### Dependency
+### Font size and heatmap layout adjustments (make_heatmap_font.py, convert_smyk.py)
+
+#### make_heatmap_font.py
+Set the figure width to 170 mm for double-column placement.
+Standardized the font sizes of plot titles, axis tick labels, cell annotations, colorbar labels, and colorbar tick labels to 10 pt.
+Increased the PNG output resolution from 300 dpi to 600 dpi.
+Transposed both dataset-level and sample-level cancer type × database heatmaps to ensure consistent axis orientation, with cancer types on the Y-axis and databases on the X-axis.
+Applied line wrapping to long cancer type labels in both cancer type × database and cancer type × SRT technology heatmaps at the dataset and sample levels.
+Rotated numerical annotations in the Total row and values of 1,000 or greater by 90 degrees in the sample-level cancer type × database heatmap to prevent text overlap.
+Retained the original figure height calculation, font family (Arial), color scheme, logarithmic color scaling, and PDF output settings.
+No changes were made to data processing, deduplication, aggregation, or sorting logic.
+Usage is the same as for `make_heatmap.py`.
+
+#### convert_cmyk.py
+convert_cmyk.py converts RGB heatmap images to CMYK TIFF files using an ICC color profile, while preserving the original pixel dimensions.
+Input: The input filenames are hard-coded in the script. Modify `INPUT_FILES` before execution.
+Output: CMYK TIFF files with LZW compression (600 dpi metadata by default), saved in the directory specified by `OUTPUT_DIR`.
+Note: The script uses the macOS Generic CMYK ICC profile. Modify `CMYK_PROFILE` if necessary. Transparent areas are replaced with a white background.
+Run the script using:
+
+```bash
+python3 convert_cmyk.py
+```
+
+## Dependency
 The required Python packages are listed in the following file: 
 `../requirements.txt`
 

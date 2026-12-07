@@ -183,6 +183,29 @@ SVG files preserve editable text.
 
 ---
 
+### Font size and figure dimension adjustments (permutation_rev_font.py and visualization_permutation_gse_font.py, convert_cmyk.py)
+
+#### permutation_rev_font.py and visualization_permutation_gse_font.py
+Set the figure width to 170 mm for double-column placement.
+Standardized the font sizes of plot titles, axis labels, tick labels, legends, and numerical annotations to 10 pt.
+Standardized the font family to Arial.
+Increased the PNG output resolution from 200 dpi to 600 dpi.
+Removed bbox_inches="tight" from the figure export settings to preserve the specified figure width.
+Retained the original figure height settings and editable text in SVG outputs.
+No changes were made to data processing, permutation procedures, statistical calculations, histogram bin settings, or other plotting specifications unrelated to these adjustments.
+Usage is the same as for `permutation_rev.py` and `visualization_permutation_gse.py`.
+
+#### convert_cmyk.py
+convert_cmyk.py converts RGB heatmap images to CMYK TIFF files using an ICC color profile, while preserving the original pixel dimensions.
+Input: The input filenames are hard-coded in the script. Modify `INPUT_FILES` before execution.
+Output: CMYK TIFF files with LZW compression (600 dpi metadata by default), saved in the directory specified by `OUTPUT_DIR`.
+Note: The script uses the macOS Generic CMYK ICC profile. Modify `CMYK_PROFILE` if necessary. Transparent areas are replaced with a white background.
+Run the script using:
+
+```bash
+python3 convert_cmyk.py
+```
+
 ## Dependencies
 
 The required Python packages are listed in:

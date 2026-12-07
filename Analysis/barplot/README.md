@@ -64,7 +64,28 @@ The script generates the following five files:
 | **fig_db_cancer_types.pdf / .png** | Bar plot showing the number of unique primary cancer types per database, sorted in descending order (left to right). |
 | **fig_db_srt_types.pdf / .png** | Bar plot showing the number of unique SRT technologies per database, sorted in descending order (left to right). |
 
-#### Dependency
+### Font size and figure dimension adjustments (make_barplot_font.py, convert_cmyk.py)
+
+#### make_barplot_font.py
+Set the figure width to 170 mm for double-column placement.
+Standardized the font sizes of plot titles, axis labels, tick labels, and numerical annotations to 10 pt.
+Increased the PNG output resolution from 300 dpi to 600 dpi.
+Retained the original figure height, font family (Arial), and PDF output settings.
+No changes were made to data processing, aggregation, or other plotting settings.
+Usage is the same as for `make_barplot.py`.
+
+#### convert_cmyk.py
+convert_cmyk.py converts RGB images to CMYK TIFF files using an ICC color profile, while preserving the original pixel dimensions.
+Input: The input filename is hard-coded in the script. Modify INPUT_FILE before execution.
+Output: CMYK TIFF files with LZW compression (600 dpi metadata by default).
+Note: The script uses the macOS Generic CMYK ICC profile. Modify CMYK_PROFILE if necessary.
+Run the script using:
+
+```bash
+python3 convert_cmyk.py
+```
+
+## Dependency
 The required Python packages are listed in the following file: 
 `../requirements.txt`
 
