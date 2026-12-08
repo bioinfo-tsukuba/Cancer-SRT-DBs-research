@@ -6,7 +6,7 @@ from io import BytesIO
 # ===== Settings =====
 
 INPUT_FILE = Path("timeline_network_editted.png")
-OUTPUT_DIR = Path("./Figure_CMYK_600dpi")
+OUTPUT_DIR = Path("./Figure_CMYK_300dpi")
 
 CMYK_PROFILE = Path(
     "/System/Library/ColorSync/Profiles/"
@@ -15,7 +15,7 @@ CMYK_PROFILE = Path(
 
 # None: preserve original DPI
 # 300 or 600: explicitly set DPI metadata
-OUTPUT_DPI = 600
+OUTPUT_DPI = 300
 
 # ====================
 

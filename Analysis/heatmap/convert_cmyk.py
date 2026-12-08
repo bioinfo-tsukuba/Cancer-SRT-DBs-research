@@ -6,7 +6,7 @@ from io import BytesIO
 # ===== Settings =====
 
 INPUT_FILES = [Path("Figure_2A.png"), Path("Figure_2B.png"), Path("Figure_3.png"), Path("Supplementary_Figure_1A.png"), Path("Supplementary_Figure_1B.png"), Path("Supplementary_Figure_2.png")]
-OUTPUT_DIR = Path("./Figure_CMYK_600dpi")
+OUTPUT_DIR = Path("./Figure_CMYK_300dpi")
 
 CMYK_PROFILE = Path(
     "/System/Library/ColorSync/Profiles/"
@@ -15,7 +15,7 @@ CMYK_PROFILE = Path(
 
 # None: preserve original DPI
 # 300 or 600: explicitly set DPI metadata
-OUTPUT_DPI = 600
+OUTPUT_DPI = 300
 
 # ====================
 

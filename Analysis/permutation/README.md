@@ -198,7 +198,7 @@ Usage is the same as for `permutation_rev.py` and `visualization_permutation_gse
 #### convert_cmyk.py
 convert_cmyk.py converts RGB heatmap images to CMYK TIFF files using an ICC color profile, while preserving the original pixel dimensions.
 Input: The input filenames are hard-coded in the script. Modify `INPUT_FILES` before execution.
-Output: CMYK TIFF files with LZW compression (600 dpi metadata by default), saved in the directory specified by `OUTPUT_DIR`.
+Output: CMYK TIFF files with LZW compression (300 dpi metadata by default), saved in the directory specified by `OUTPUT_DIR`.
 Note: The script uses the macOS Generic CMYK ICC profile. Modify `CMYK_PROFILE` if necessary. Transparent areas are replaced with a white background.
 Run the script using:
 

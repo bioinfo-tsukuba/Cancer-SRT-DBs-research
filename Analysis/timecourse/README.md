@@ -125,7 +125,7 @@ Usage is the same as for `make_timecourse.py`.
 #### convert_cmyk.py
 convert_cmyk.py converts RGB images to CMYK TIFF files using an ICC color profile, while preserving the original pixel dimensions.
 Input: The input filename is hard-coded in the script. Modify INPUT_FILE before execution.
-Output: CMYK TIFF files with LZW compression (600 dpi metadata by default).
+Output: CMYK TIFF files with LZW compression (300 dpi metadata by default).
 Note: The script uses the macOS Generic CMYK ICC profile. Modify CMYK_PROFILE if necessary.
 Run the script using:
 
